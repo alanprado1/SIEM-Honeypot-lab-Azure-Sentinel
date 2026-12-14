@@ -38,6 +38,7 @@ The screenshots record the portal interface used in May 2026. Some menus can dif
 - [Creating the Attack Map](#creating-the-attack-map)
 - [Results and What I Learned](#results-and-what-i-learned)
 - [Cleaning Up the Lab](#cleaning-up-the-lab)
+- [Related Project](#related-project)
 
 ## Preparing the Azure Resources
 
@@ -369,6 +370,8 @@ The main lesson was that each stage needs its own check. A VM being reachable do
 
 This was a collection and investigation lab. A next extension would be to add a tested Sentinel detection rule for repeated failed logons, investigate its incidents, and define a response process.
 
+> **Follow-up project:** I took that next step in the [Enterprise Security Architecture, Deception & GRC Lab](https://github.com/alanprado1/enterprise-security-grc-lab). It is a segmented VMware lab with a pfSense firewall, a Cowrie honeypot in a zero-egress DMZ, five Sentinel analytics rules, automated incident response with threat intel enrichment, documented playbooks and an ISO 27001 control mapping.
+
 ## Cleaning Up the Lab
 
 After the observation period, close the public exposure and stop the exporter. Save any evidence you want to keep before removing the resources.
@@ -380,6 +383,10 @@ For a dedicated lab group, open **Resource groups > honeypot-vm_group > Delete r
 The screenshot records the deletion review, not a completed deletion confirmation. After submitting it, check that the resources have actually been removed and review the subscription for remaining lab resources or charges. Resources outside the selected group may need separate attention.
 
 Revoke or rotate the lab API key if it is no longer needed, and retain only redacted copies of screenshots shared publicly.
+
+## Related Project
+
+[Enterprise Security Architecture, Deception & GRC Lab](https://github.com/alanprado1/enterprise-security-grc-lab): the follow-up to this lab, adding detection rules, incidents, automated response and governance mapping.
 
 ## References
 
